@@ -18,6 +18,7 @@ Character classification and comparison operations for **Pure** `IChar` primitiv
 | Type | True when |
 |------|-----------|
 | `IsDigitCondition` | The character is a decimal digit |
+| `IsLetterCondition` | The character is a letter |
 | `IsLetterOrDigitCondition` | The character is a letter or decimal digit |
 | `IsUpperCondition` | The character is an uppercase letter |
 | `IsLowerCondition` | The character is a lowercase letter |
@@ -25,6 +26,7 @@ Character classification and comparison operations for **Pure** `IChar` primitiv
 | `IsSeparatorCondition` | The character is a separator |
 | `IsControlCondition` | The character is a control character |
 | `IsSymbolCondition` | The character is a symbol |
+| `IsPunctuationCondition` | The character is a punctuation mark |
 
 ### Comparison (implement `IBool`)
 
