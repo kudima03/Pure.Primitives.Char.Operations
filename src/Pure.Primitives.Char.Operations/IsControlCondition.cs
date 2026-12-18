@@ -17,6 +17,11 @@ public sealed record IsControlCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsControl(x.CharValue));
 
+    public bool Equals(IsControlCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

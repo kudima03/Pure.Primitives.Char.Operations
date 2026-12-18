@@ -17,6 +17,11 @@ public sealed record IsDigitCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsDigit(x.CharValue));
 
+    public bool Equals(IsDigitCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

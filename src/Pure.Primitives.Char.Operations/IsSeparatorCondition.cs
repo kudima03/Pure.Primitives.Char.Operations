@@ -17,6 +17,11 @@ public sealed record IsSeparatorCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsSeparator(x.CharValue));
 
+    public bool Equals(IsSeparatorCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

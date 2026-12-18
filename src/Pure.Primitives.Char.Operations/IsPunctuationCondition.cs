@@ -17,6 +17,11 @@ public sealed record IsPunctuationCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsPunctuation(x.CharValue));
 
+    public bool Equals(IsPunctuationCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

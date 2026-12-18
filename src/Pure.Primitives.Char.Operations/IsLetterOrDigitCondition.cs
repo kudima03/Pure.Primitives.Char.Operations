@@ -17,6 +17,11 @@ public sealed record IsLetterOrDigitCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsLetterOrDigit(x.CharValue));
 
+    public bool Equals(IsLetterOrDigitCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

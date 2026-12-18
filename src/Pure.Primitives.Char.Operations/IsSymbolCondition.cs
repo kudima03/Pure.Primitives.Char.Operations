@@ -17,6 +17,11 @@ public sealed record IsSymbolCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsSymbol(x.CharValue));
 
+    public bool Equals(IsSymbolCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();
