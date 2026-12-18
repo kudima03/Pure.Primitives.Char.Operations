@@ -17,6 +17,11 @@ public sealed record IsUpperCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsUpper(x.CharValue));
 
+    public bool Equals(IsUpperCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

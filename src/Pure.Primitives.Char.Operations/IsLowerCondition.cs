@@ -17,6 +17,11 @@ public sealed record IsLowerCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsLower(x.CharValue));
 
+    public bool Equals(IsLowerCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

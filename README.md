@@ -11,6 +11,8 @@ Character classification and comparison operations for **Pure** `IChar` primitiv
 
 `Pure.Primitives.Char.Operations` provides sealed record types that perform classification and comparison operations on `IChar` values, returning results as `IBool`. Each type is a composable value object — lazy, side-effect-free, and fully AOT-compatible.
 
+`Equals`, `GetHashCode` and `ToString` throw `NotSupportedException` on every type; compare `.BoolValue` instead.
+
 ## Types
 
 ### Classification (implement `IBool`)

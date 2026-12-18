@@ -17,6 +17,11 @@ public sealed record IsLetterCondition : IBool
             ? throw new ArgumentException()
             : _values.All(x => char.IsLetter(x.CharValue));
 
+    public bool Equals(IsLetterCondition? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();
